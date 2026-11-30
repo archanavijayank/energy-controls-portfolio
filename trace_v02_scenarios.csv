@@ -1,0 +1,97 @@
+case_id,minute,request,grid,feasible,controller,equipment,meter,age_seconds,limits,test_scenario
+0,0,45,45,45,45.0,45.0,45.0,0,[],normal
+0,5,45,45,45,45.0,45.0,45.0,0,[],normal
+0,10,45,45,45,45.0,45.0,45.0,0,[],normal
+0,15,45,45,45,45.0,45.0,45.0,0,[],normal
+0,20,45,45,45,45.0,45.0,45.0,0,[],normal
+0,25,45,45,45,45.0,45.0,45.0,0,[],normal
+0,30,45,45,45,45.0,45.0,45.0,0,[],normal
+0,35,45,45,45,45.0,45.0,45.0,0,[],normal
+0,40,45,45,45,45.0,45.0,45.0,0,[],normal
+0,45,45,45,45,45.0,45.0,45.0,0,[],normal
+0,50,45,45,45,45.0,45.0,45.0,0,[],normal
+0,55,45,45,45,45.0,45.0,45.0,0,[],normal
+1,0,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,5,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,10,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,15,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,20,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,25,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,30,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,35,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,40,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,45,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,50,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+1,55,45,25,25,25.0,25.0,25.0,0,[],grid restriction
+2,0,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,5,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,10,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,15,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,20,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,25,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,30,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,35,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,40,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,45,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,50,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+2,55,45,45,45,30.0,30.0,30.0,0,[],controller mismatch
+3,0,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,5,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,10,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,15,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,20,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,25,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,30,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,35,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,40,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,45,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,50,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+3,55,45,45,45,45.0,22.5,22.5,0,[],equipment mismatch
+4,0,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,5,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,10,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,15,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,20,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,25,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,30,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,35,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,40,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,45,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,50,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+4,55,45,45,45,45.0,45.0,22.5,600,[],stale telemetry
+5,0,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,5,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,10,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,15,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,20,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,25,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,30,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,35,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,40,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,45,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,50,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+5,55,45,45,20,20.0,20.0,20.0,0,"['Thermal: 20 MW', 'Energy: 30 MW']",overlapping constraints
+6,0,45,45,45,,22.5,22.5,0,[],missing controller
+6,5,45,45,45,,22.5,22.5,0,[],missing controller
+6,10,45,45,45,,22.5,22.5,0,[],missing controller
+6,15,45,45,45,,22.5,22.5,0,[],missing controller
+6,20,45,45,45,,22.5,22.5,0,[],missing controller
+6,25,45,45,45,,22.5,22.5,0,[],missing controller
+6,30,45,45,45,,22.5,22.5,0,[],missing controller
+6,35,45,45,45,,22.5,22.5,0,[],missing controller
+6,40,45,45,45,,22.5,22.5,0,[],missing controller
+6,45,45,45,45,,22.5,22.5,0,[],missing controller
+6,50,45,45,45,,22.5,22.5,0,[],missing controller
+6,55,45,45,45,,22.5,22.5,0,[],missing controller
+7,0,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,5,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,10,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,15,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,20,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,25,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,30,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,35,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,40,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,45,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,50,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
+7,55,45,45,45,45.0,45.0,22.5,0,[],meter mismatch
